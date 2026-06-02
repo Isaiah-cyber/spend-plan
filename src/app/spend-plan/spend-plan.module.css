@@ -1,0 +1,379 @@
+/* ─── Page ─────────────────────────────────────────────────────────── */
+.page {
+  min-height: 100vh;
+  background: #f0f2f5;
+  padding-bottom: 60px;
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background: #fff;
+  border-bottom: 1px solid #d1d5db;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.monthNav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.monthLabel {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+  min-width: 140px;
+  text-align: center;
+}
+
+.navBtn {
+  background: #e5e7eb;
+  border: none;
+  border-radius: 6px;
+  width: 32px;
+  height: 32px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #374151;
+  transition: background 0.15s;
+}
+.navBtn:hover { background: #d1d5db; }
+
+.todayBtn {
+  background: #667eea;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.saveIndicator {
+  border: none;
+  background: transparent;
+  color: #10b981;
+  font-weight: 700;
+  font-size: 14px;
+  width: 70px;
+}
+
+.saveBtn {
+  background: #667eea;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 18px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.saveBtn:hover { background: #5a67d8; }
+
+/* ─── Banner ───────────────────────────────────────────────────────── */
+.banner {
+  background: #1e3a5f;
+  padding: 20px 28px;
+  color: #fff;
+}
+
+.bannerTitle {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin: 0 0 12px;
+  color: #fff;
+}
+
+.bannerMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 14px;
+  color: rgba(255,255,255,0.85);
+}
+
+.metaInput {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255,255,255,0.4);
+  color: #fff;
+  font-size: 14px;
+  padding: 2px 4px;
+  width: 140px;
+  outline: none;
+}
+.metaInput::placeholder { color: rgba(255,255,255,0.5); }
+
+/* ─── Layout ───────────────────────────────────────────────────────── */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  padding: 24px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+.leftCol, .rightCol {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ─── Section / Table ──────────────────────────────────────────────── */
+.section {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.sectionHeader {
+  background: #374151;
+  color: #fff;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  padding: 6px 12px;
+  text-decoration: underline;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.table th {
+  background: #f8fafc;
+  color: #475569;
+  font-weight: 700;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 6px 8px;
+  text-align: left;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.table td {
+  padding: 3px 6px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.table tfoot td {
+  background: #f8fafc;
+  font-weight: 700;
+  border-top: 2px solid #e5e7eb;
+  border-bottom: none;
+}
+
+.totalLabel { color: #475569; font-size: 12px; }
+.totalCell { color: #1e293b; font-weight: 700; font-size: 13px; }
+
+.struckRow td {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+/* ─── Inputs ───────────────────────────────────────────────────────── */
+.textInput {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  padding: 4px 2px;
+  color: #1e293b;
+  outline: none;
+  box-sizing: border-box;
+}
+.textInput:focus {
+  background: #eff6ff;
+  border-radius: 4px;
+  padding: 4px 4px;
+}
+
+.numInput {
+  width: 80px;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  text-align: right;
+  padding: 4px 2px;
+  color: #1e293b;
+  outline: none;
+  font-variant-numeric: tabular-nums;
+}
+.numInput:focus {
+  background: #eff6ff;
+  border-radius: 4px;
+  padding: 4px 4px;
+}
+
+.selectInput {
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  color: #475569;
+  cursor: pointer;
+  outline: none;
+  width: 100%;
+}
+.selectInput:focus { background: #eff6ff; border-radius: 4px; }
+
+/* ─── Rule Table ───────────────────────────────────────────────────── */
+.ruleTable {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+  font-size: 13px;
+}
+
+.goldHeader th {
+  background: #d97706;
+  color: #fff;
+  font-weight: 700;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 12px;
+  padding: 6px 10px;
+}
+
+.ruleLabel {
+  font-weight: 700;
+  color: #374151;
+  padding: 5px 8px;
+  font-size: 12px;
+}
+
+/* ─── Summary ──────────────────────────────────────────────────────── */
+.summaryBox {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+.summaryHeader {
+  background: #dc2626;
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  text-align: center;
+  padding: 8px;
+}
+
+.summaryGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 12px;
+  gap: 12px;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  padding: 3px 0;
+  color: #374151;
+}
+
+.summaryRow span:last-child {
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.negative span:last-child { color: #dc2626; }
+
+.balanceBox {
+  background: #fef9c3;
+  border-radius: 6px;
+  padding: 8px 10px;
+}
+
+.balanceBoxHeader {
+  font-weight: 700;
+  font-size: 12px;
+  color: #92400e;
+  margin-bottom: 4px;
+  text-align: center;
+}
+
+.balanceBox .summaryRow { font-size: 12px; }
+
+.clearBtn {
+  display: block;
+  width: calc(100% - 24px);
+  margin: 8px 12px 12px;
+  background: #dc2626;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px;
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+}
+.clearBtn:hover { background: #b91c1c; }
+
+/* ─── Debt Table ───────────────────────────────────────────────────── */
+.debtTable {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+/* ─── Small / Annual Table ─────────────────────────────────────────── */
+.smallTable .numInput { width: 70px; }
+
+/* ─── Footer ───────────────────────────────────────────────────────── */
+.footer {
+  max-width: 1200px;
+  margin: 20px auto 0;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.footerNote {
+  font-size: 12px;
+  color: #94a3b8;
+  text-align: center;
+}
+
+/* ─── Responsive ───────────────────────────────────────────────────── */
+@media (max-width: 768px) {
+  .layout {
+    grid-template-columns: 1fr;
+    padding: 12px;
+  }
+  .bannerMeta { flex-direction: column; gap: 6px; }
+  .summaryGrid { grid-template-columns: 1fr; }
+  .debtTable { overflow-x: auto; display: block; }
+  .table { font-size: 12px; }
+  .numInput { width: 60px; }
+}
